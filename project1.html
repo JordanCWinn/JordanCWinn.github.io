@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 1 - Turtle Graphics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Project 1: Turtle Graphics</h1>
+    <p>My first Python programming project</p>
+    <a href="index.html">Back to About Me</a>
+</header>
+
+<section>
+    <h2>Project Overview</h2>
+    <p>
+        This was one of my first projects in CS 110.
+        I used Python's Turtle graphics library to create
+        a simple outdoor scene featuring a tree, sun, and clouds.
+    </p>
+    <p>
+        The project introduced me to variables, conditional
+        statements, loops, and basic programming commands.
+    </p>
+</section>
+
+<section>
+    <h2>Programming Concepts</h2>
+    <ul>
+        <li>Variables: storing values such as sky color and tree size.</li>
+        <li>Conditionals: using if and else to determine the sun's color.</li>
+        <li>Loops: using a for loop to draw three clouds.</li>
+        <li>Functions: using Turtle commands to control drawing.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Original Python Code</h2>
+    <p>Below is the original code from my Project 1 assignment.</p>
+
+<pre><code>import turtle
+
+# Jordan Winn
+# October 6, 2026
+# Project 1 - Simple outdoor scene using Turtle
+
+# Variables
+sky_color = "lightblue"
+tree_size = 200
+screen = turtle.Screen()
+screen.bgcolor(sky_color)
+
+# Draw Tree
+turtle.penup()
+turtle.goto(-200, -150)
+turtle.pendown()
+turtle.left(90)
+turtle.forward(tree_size)
+turtle.color("green")
+
+turtle.circle(50)
+turtle.forward(50)
+turtle.color("green")
+turtle.circle(60)
+
+turtle.penup()
+turtle.goto(-150,80)
+turtle.pendown()
+turtle.color("green")
+turtle.circle(50)
+
+turtle.penup()
+turtle.goto(200, 150)
+turtle.pendown()
+
+# Draw Sun
+if sky_color == "lightblue":
+    turtle.color("yellow")
+else:
+    turtle.color("white")
+
+turtle.begin_fill()
+turtle.circle(50)
+turtle.end_fill()
+
+# Draw Clouds
+turtle.penup()
+turtle.goto(0, 120)
+turtle.right(90)
+turtle.color("white")
+
+for i in range(3):
+    turtle.pendown()
+    turtle.circle(30)
+    turtle.penup()
+    turtle.forward(40)
+
+turtle.done()</code></pre>
+
+</section>
+
+<footer>
+    <p>CS 110 - Project 1 | Jordan Winn</p>
+    <a href="index.html">Return to Homepage</a>
+</footer>
+
+</body>
+</html>
